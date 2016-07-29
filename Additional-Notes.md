@@ -4,6 +4,8 @@ Make sure you get the latest versions of the `x64dbg.lib`, `x64bridge.lib` files
 
 Including a manifest and version info in your plugin .dll (.dp64) may prevent anti-virus false positives. The testplugin has an example of this usage.
 
+Useful resources:
+
 * [RadASM IDE](http://www.softpedia.com/get/Programming/File-Editors/RadASM.shtml)
 * [Masm32](http://www.masm32.com/masmdl.htm)
 * [JWasm64](http://masm32.com/board/index.php?topic=3795.0)
